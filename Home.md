@@ -227,20 +227,129 @@ HTTP 1.1 400 Bad Request
 ```
 
 ## 3 MongoDB
-### 3.1 Place Coordinate
+### 3.1 get Tweets
 
 ### REQUEST:
 ```
-GET /api/v1/twitter/getPlaceCoord/:placeId
+POST /api/v1/mongo/getTweets
+{
+  "filter" : {
+       "bbox" : {
+            "southWest": {"lat": <double>, "lng": <double>}, 
+            "northEast": {"lat": <double>, "lng": <double>}
+        },
+        "keywords" : [<String>, <String>, ...]
+   }
+}
+```
+Optional parameters:
+* bbox
+* keywords
+
+### RESPONSE:
+_on success:_
+```
+HTTP 1.1 200 OK
+{ 
+   "tweetCollection" : [<tweet>, <tweet>, ...]
+}
+
+```
+_on failure / error:_
+```
+HTTP 1.1 404 Not Found
+{
+ "error" : "<errorMessage:string>"
+}
+```
+
+### 3.2 post Tweet
+
+### REQUEST:
+```
+POST /api/v1/mongo/postTweet
+{
+ "_id" : <String>,
+ "Nid" : <int>,
+ "url" : <String>,
+ "text" : <String>,
+ "createdAt" : <date>,
+ "places": {
+   "coordinates" : {"lat" : <double>, "lng" : <double>},
+   "placeName" : <String>
+   },
+ "author" : {
+   "id" : <int>, 
+   "name" : <String>,
+   "url" : <String>
+   },
+ "media" : [{
+   "id" : <int>,
+   "url" : <String>
+   }]
+}
 ```
 
 ### RESPONSE:
 _on success:_
 ```
 HTTP 1.1 200 OK
+```
+_on failure / error:_
+```
+HTTP 1.1 400 Bad Request
 {
-    "name" : "<placeName:String>",
-    "coordinate" : {"lat" : <double>, "lng" : <double>}           
+ "error" : "<errorMessage:string>"
+}
+```
+
+### 3.3 post extreme weather
+
+### REQUEST:
+```
+POST /api/v1/mongo/postWeather
+
+{
+  "FeatureCollection" : <DWDResponse>
+}
+```
+
+### RESPONSE:
+_on success:_
+```
+HTTP 1.1 200 OK
+```
+_on failure / error:_
+```
+HTTP 1.1 400 Bad Request
+{
+ "error" : "<errorMessage:string>"
+}
+```
+
+### 3.4 get extreme weather
+
+### REQUEST:
+```
+POST /api/v1/mongo/getWeather
+
+{
+    "bbox" : {
+            "southWest": {"lat": <double>, "lng": <double>}, 
+            "northEast": {"lat": <double>, "lng": <double>}
+        }
+}
+```
+Optional parameters:
+* bbox
+
+### RESPONSE:
+_on success:_
+```
+HTTP 1.1 200 OK
+
+{
+  "FeatureCollection" : <DWDResponse>
 }
 ```
 _on failure / error:_
@@ -250,3 +359,10 @@ HTTP 1.1 400 Bad Request
  "error" : "<errorMessage:string>"
 }
 ```
+
+
+### 3.5 post radar
+???
+
+### 3.6 get radar
+???
