@@ -1,24 +1,34 @@
 # Twitter Collection
-
+```
 {
-"_id" : <String>,
-"Nid" : <int>,
-"url" : <String>,
-"text" : <String>,
-"createdAt" : <date>,
-"places": {
+ "_id" : <String>,
+ "Nid" : <int>,
+ "url" : <String>,
+ "text" : <String>,
+ "createdAt" : <date>,
+ "places": {
    "coordinates" : {"lat" : <double>, "lng" : <double>},
    "placeName" : <String>
    },
-"author" : {
+ "author" : {
    "id" : <int>, 
    "name" : <String>,
    "url" : <String>
    },
-"media" : [{
+ "media" : [{
    "id" : <int>,
    "url" : <String>
    }]
 }
+```
 
 # DWD Collection
+## Extreme weather events
+```
+{
+
+ Feature Collection (Response from DWD)
+
+}
+```
+## precipitation radar
