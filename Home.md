@@ -5,7 +5,7 @@
 
 ### REQUEST:
 ```
-POST /api/v1/DWD/extremeWeather
+POST /api/v1/dwd/extremeWeather
 {
   "bbox" : {
             "southWest": {"lat": <double>, "lng": <double>}, 
@@ -38,7 +38,7 @@ HTTP 1.1 400 Bad Request
 
 ### REQUEST:
 ```
-POST /api/v1/DWD/radar
+POST /api/v1/dwd/radar
 {
   "bbox" : {
             "southWest": {"lat": <double>, "lng": <double>}, 
