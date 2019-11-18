@@ -92,9 +92,9 @@ HTTP 1.1 400 Bad Request
 ```
 POST /api/v1/twitter/searchTweets
 {
-    "area" : {
-            "coordinate": {"lat": <double>, "lng": <double>}, 
-            "radius": <int>
+     "bbox" : {
+            "southWest": {"lat": <double>, "lng": <double>}, 
+            "northEast": {"lat": <double>, "lng": <double>}
            },
     "filter" : "<keyword:String>",
     "since" : <minutes:int>
