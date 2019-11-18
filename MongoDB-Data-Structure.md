@@ -2,7 +2,7 @@
 ```
 {
  "_id" : <String>,
- "Nid" : <int>,
+ "tweetId" : <int>,
  "url" : <String>,
  "text" : <String>,
  "createdAt" : <date>,
