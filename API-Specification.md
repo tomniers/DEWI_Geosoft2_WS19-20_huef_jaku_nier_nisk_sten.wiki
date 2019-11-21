@@ -337,11 +337,10 @@ POST /api/v1/mongo/getWeather
     "bbox" : {
             "southWest": {"lat": <double>, "lng": <double>}, 
             "northEast": {"lat": <double>, "lng": <double>}
-        }
+        },
+    "event": ['<event>', '<event>', ... , '<event>']
 }
 ```
-Optional parameters:
-* bbox
 
 ### RESPONSE:
 _on success:_
