@@ -269,8 +269,7 @@ HTTP 1.1 404 Not Found
 ```
 POST /api/v1/mongo/postTweet
 {
- "_id" : <String>,
- "Nid" : <int>,
+ "tweetId" : <int>,
  "url" : <String>,
  "text" : <String>,
  "createdAt" : <date>,
