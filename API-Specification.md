@@ -274,7 +274,7 @@ POST /api/v1/mongo/postTweet
  "text" : <String>,
  "createdAt" : <date>,
  "places" : {
-   "coordinates" : {"lat": <double>, "long": <double>},
+   "coordinates" : {"lat": <double>, "lng": <double>},
    "placeName" : <String>
  },
  "author" : {
