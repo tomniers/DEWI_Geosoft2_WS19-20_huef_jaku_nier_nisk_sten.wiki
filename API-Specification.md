@@ -269,15 +269,14 @@ HTTP 1.1 404 Not Found
 ```
 POST /api/v1/mongo/postTweet
 {
- "tweetId" : <int>,
+ "Nid" : <int>,
  "url" : <String>,
  "text" : <String>,
  "createdAt" : <date>,
- "geometry" : {
-   "coordinates" : [<long>, <lat>],
-   "type" : "Point"
+ "places" : {
+   "coordinates" : {"lat": <double>, "long": <double>},
+   "placeName" : <String>
  },
- "placeName" : <String>,
  "author" : {
    "id" : <int>, 
    "name" : <String>,
