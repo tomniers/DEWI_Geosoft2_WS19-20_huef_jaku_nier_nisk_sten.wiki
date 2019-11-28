@@ -273,10 +273,11 @@ POST /api/v1/mongo/postTweet
  "url" : <String>,
  "text" : <String>,
  "createdAt" : <date>,
- "places": {
-   "coordinates" : {"lat" : <double>, "lng" : <double>},
-   "placeName" : <String>
-   },
+ "geometry" : {
+   "coordinates" : [<long>, <lat>],
+   "type" : "Point"
+ },
+ "placeName" : <String>,
  "author" : {
    "id" : <int>, 
    "name" : <String>,
