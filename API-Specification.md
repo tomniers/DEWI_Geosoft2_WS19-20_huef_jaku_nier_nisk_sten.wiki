@@ -5,13 +5,8 @@
 
 ### REQUEST:
 ```
-POST /api/v1/dwd/extremeWeather
-{
-  "bbox" : {
-            "southWest": {"lat": <double>, "lng": <double>}, 
-            "northEast": {"lat": <double>, "lng": <double>}
-           }
-}
+GET /api/v1/dwd/extremeWeather
+
 ```
 
 ### RESPONSE:
