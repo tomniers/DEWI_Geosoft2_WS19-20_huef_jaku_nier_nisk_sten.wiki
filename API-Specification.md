@@ -301,7 +301,7 @@ HTTP 1.1 400 Bad Request
 
 ### REQUEST:
 ```
-POST /api/v1/mongo/postWeather
+POST /api/v1/mongo/extremeWeather
 
 {
   "FeatureCollection" : <DWDResponse>
@@ -310,14 +310,37 @@ POST /api/v1/mongo/postWeather
 
 ### RESPONSE:
 _on success:_
+
 ```
-HTTP 1.1 200 OK
+HTTP 1.1 200 Ok
+
+{
+  "code": "success",
+  "message": "No data - nothing to store."
+}
 ```
+
+```
+HTTP 1.1 201 Created
+
+{
+  "code": "success",
+  "message": "Everything is updated or stored."
+  "stats": {
+             "new": <Number>,
+             "updated": <Number>,
+             "deleted": <Number>
+  }
+}
+```
+
 _on failure / error:_
 ```
 HTTP 1.1 400 Bad Request
+
 {
- "error" : "<errorMessage:string>"
+  "code": "error",
+  "message": "Error while storing data in MongoDB."
 }
 ```
 
@@ -325,15 +348,18 @@ HTTP 1.1 400 Bad Request
 
 ### REQUEST:
 ```
-POST /api/v1/mongo/getWeather
+GET /api/v1/mongo/extremeWeather
 
 {
     "bbox" : {
             "southWest": {"lat": <double>, "lng": <double>}, 
             "northEast": {"lat": <double>, "lng": <double>}
         },
-    "event": ['<event>', '<event>', ... , '<event>']
+    "events": ['<event>', '<event>', ... , '<event>'],
+    "minutes": <Number>
 }
+
+parameter 'events' and 'minutes' are optional
 ```
 
 ### RESPONSE:
@@ -349,7 +375,8 @@ _on failure / error:_
 ```
 HTTP 1.1 400 Bad Request
 {
- "error" : "<errorMessage:string>"
+ "code": "error" 
+ "message" : "Error while getting extreme weather events from MongoDB."
 }
 ```
 
