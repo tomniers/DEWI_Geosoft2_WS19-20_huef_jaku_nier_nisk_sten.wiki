@@ -368,7 +368,8 @@ _on success:_
 HTTP 1.1 200 OK
 
 {
-  "FeatureCollection" : <DWDResponse>
+  "code": "success",
+  "result": <GeoJSON>
 }
 ```
 _on failure / error:_
