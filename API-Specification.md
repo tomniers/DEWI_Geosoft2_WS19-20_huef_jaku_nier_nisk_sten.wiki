@@ -23,7 +23,8 @@ on failure / error:
 ```
 HTTP 1.1 400 Bad Request
 {
- "error" : "<errorMessage:string>"
+ "code": "error"
+ "message" : "Error: DWD WFS is not working"
 }
 ```
 
