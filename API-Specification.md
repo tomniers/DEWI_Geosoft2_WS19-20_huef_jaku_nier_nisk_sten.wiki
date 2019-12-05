@@ -15,10 +15,8 @@ on success:
 HTTP 1.1 200 OK
 
 {
-   "FeatureCollection": 
-          {
-           ...
-          }
+   "code": "success",
+   "result": <GeoJSON>
 }
 ```
 on failure / error:
