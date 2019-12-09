@@ -13,7 +13,5 @@
   * GET Search Tweets
 * api/v1/social/twitter/user/:userId
   * GET User Information
-* api/v1/social/twitter/user/:userId/media/:mediaId
-  * GET Media Information
 * api/v1/social/twitter/place/:placeId
   * GET Place coordinate
