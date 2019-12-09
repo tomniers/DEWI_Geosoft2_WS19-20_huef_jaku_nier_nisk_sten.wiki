@@ -1,6 +1,7 @@
 ## weather
 * api/v1/weather/events/dwd
   * GET weather events
+  * POST weather events (request from dwd and save events in mongoDB)
 * api/v1/weather/precipitation/radar/dwd
   * GET precipitation data
 
