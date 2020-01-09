@@ -85,7 +85,7 @@ HTTP 1.1 500 Internal Server Error
 ```
 
 ## 2 Twitter
-### 2.2 Get Tweets
+### 2.1 Get Tweets
 
 ### REQUEST:
 ```
@@ -105,13 +105,27 @@ _on success:_
 HTTP 1.1 200 OK
 {
    "tweets" : [{
-                   "createdAt" : <date>, 
-                   "id" : <int>,  
-                   "text" : <String>, 
-                   "user" : {"name" : <String>, "url" : <String>},  
-                   "url" : <String>
+                "_id" : <String>,
+                "tweetId" : <int>,
+                "url" : <String>,
+                "text" : <String>,
+                "createdAt" : <date>,
+                "geometry" : {
+                           "coordinates" : [<long>, <lat>],
+                           "type" : "Point"
+                 },
+                 "placeName" : <String>,
+                 "author" : {
+                           "id" : <int>, 
+                           "name" : <String>,
+                           "url" : <String>
+                  },
+                 "media" : [{
+                            "id" : <int>,
+                            "url" : <String>
                  }]
-}
+               }]
+             }
 
 ```
 _on failure / error:_
@@ -122,56 +136,7 @@ HTTP 1.1 400 Bad Request
 }
 ```
 
-### 2.3 User Information
-
-### REQUEST:
-```
-GET /api/v1/twitter/getUser/:id
-```
-
-### RESPONSE:
-_on success:_
-```
-HTTP 1.1 200 OK
-{
-    "user" : { 
-               "id" : <int>, 
-               "name" : <String>,
-               "url" : <String>
-             }               
-}
-```
-_on failure / error:_
-```
-HTTP 1.1 400 Bad Request
-{
- "error" : "<errorMessage:string>"
-}
-```
-### 2.4 Media Information
-
-### REQUEST:
-```
-GET /api/v1/twitter/getMedia/:userId/:mediaId
-```
-
-### RESPONSE:
-_on success:_
-```
-HTTP 1.1 200 OK
-{
-    "mediaUrl" : <String>               
-}
-```
-_on failure / error:_
-```
-HTTP 1.1 400 Bad Request
-{
- "error" : "<errorMessage:string>"
-}
-```
-
-### 2.5 Set stream filter
+### 2.2 Set stream filter
 
 ### REQUEST:
 ```
@@ -199,31 +164,6 @@ HTTP 1.1 400 Bad Request
  "error" : "<errorMessage:string>"
 }
 ```
-
-### 2.6 Place Coordinate
-
-### REQUEST:
-```
-GET /api/v1/twitter/getPlaceCoord/:placeId
-```
-
-### RESPONSE:
-_on success:_
-```
-HTTP 1.1 200 OK
-{
-    "name" : "<placeName:String>",
-    "coordinate" : {"lat" : <double>, "lng" : <double>}           
-}
-```
-_on failure / error:_
-```
-HTTP 1.1 400 Bad Request
-{
- "error" : "<errorMessage:string>"
-}
-```
-
 ## 3 MongoDB
 ### 3.1 get Tweets
 
