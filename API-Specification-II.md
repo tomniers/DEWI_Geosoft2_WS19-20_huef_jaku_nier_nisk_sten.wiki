@@ -140,7 +140,7 @@ HTTP 1.1 400 Bad Request
 
 ### REQUEST:
 ```
-POST /api/v1/twitter/setStreamFilter
+POST /api/v1/twitter/StreamFilter
 {
   "bbox" : {
             "southWest": {"lat": <double>, "lng": <double>}, 
