@@ -14,15 +14,12 @@ let socket = io('http://localhost:3001');
 
 ### 1.1 updates on extreme weather events
 receive a notification when extreme weather events have changed. Access via client:
-```
-socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
+<pre>
+socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges" target="_blank">weatherChanges</a>) {
 // do something
 });
-```
-
-<pre>
-**void** Click ([**Keycode**](#keycode) key) **const**
 </pre>
+
 
 ### 1.2 updates on new geolocated tweets of Germany
 receive a notification when a new geoloceated tweet is stored. Access via client:
