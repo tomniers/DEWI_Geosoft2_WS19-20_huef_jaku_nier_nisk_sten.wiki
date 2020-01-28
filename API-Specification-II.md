@@ -23,11 +23,11 @@ socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_G
 
 ### 1.2 updates on new geolocated tweets of Germany
 receive a notification when a new geoloceated tweet is stored. Access via client:
-```
-socket.on('tweet', function (data) {
+<pre>
+socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweetupdate">tweetUpdate</a>) {
 // do something
 });
-```
+</pre>
 
 
 ## 2 DWD
