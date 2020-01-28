@@ -75,7 +75,7 @@
 </pre>
 
 
-### Tweet Object
+### TweetObject
 
 <pre>
 {
