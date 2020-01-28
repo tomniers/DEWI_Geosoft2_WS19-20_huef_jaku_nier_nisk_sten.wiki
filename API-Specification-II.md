@@ -124,13 +124,13 @@ POST /api/v1/social/twitter/post
 
 ### RESPONSE:
 _on success:_
-```
+<pre>
 HTTP 1.1 200 OK
 {
    "tweets" : [<<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweet-object">TweetObject</a>>]
 }
+</pre>
 
-```
 on failure / error:
 <pre>
 HTTP 1.1 400 Bad Request
@@ -168,13 +168,13 @@ POST /api/v1/social/twitter/post/:postId
 
 ### RESPONSE:
 _on success:_
-```
+<pre>
 HTTP 1.1 200 OK
 {
    "tweet" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweet-object">TweetObject</a>>
 }
+</pre>
 
-```
 on failure / error:
 <pre>
 HTTP 1.1 400 Bad Request
