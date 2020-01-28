@@ -154,7 +154,7 @@ POST /api/v1/social/twitter/post/:postId
 {
      "bbox" : <bbox>
      "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
-     "filter" : [<String>]
+     "filter" : [<<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>]
 }
 </pre>
 | Parameter | Description | Required |
