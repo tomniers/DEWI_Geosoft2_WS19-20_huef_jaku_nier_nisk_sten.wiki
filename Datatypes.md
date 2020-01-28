@@ -1,4 +1,4 @@
-## Datatypes
+## Weather Datatypes
 
 ### WeatherChanges
 <pre>
@@ -62,4 +62,59 @@
 	}]
 }
 
-```
+</pre>
+
+## Twitter Datatypes
+
+### TweetUpdate
+
+<pre>
+{
+     "tweet": {<<a href="#tweet-object">TweetObject</a>>}     
+}
+</pre>
+
+
+### Tweet Object
+
+<pre>
+{
+        "_id" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+        "geometry" : {
+                "type" : "Point",
+                "coordinates" : [
+                        11.576708933223548,
+                        48.11341144334718
+                ]
+        },
+        "createdAt" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Date">Date</a>>,
+        "demo" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>,
+        "tweetId" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+        "url" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+        "text" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+        "accuracy" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, //Accuracy of Tweet in kilometers
+        "place" : {
+                "name" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                "bbox" : [ //bbox of the place
+                        ,  //longitude start
+                        ,  //latitude start
+                        ,  //longitude end
+                        ,  //latitude end
+                ],
+                "accuracy" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>> //Accuracy of Place in meters
+        },
+        "author" : {
+                "id" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                "name" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                "url" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                "profileImage" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>
+        },
+        "media" : [
+                {
+                        "id" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                        "url" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+                        "type" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>
+                }
+        ]
+}
+</pre>
