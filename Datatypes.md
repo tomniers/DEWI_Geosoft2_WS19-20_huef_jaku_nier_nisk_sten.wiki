@@ -4,13 +4,12 @@
 <pre>
 {
     weatherEvents: {<<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>}
-    stats: {deleted : <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, new: <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, updated: <<a onclick="return ! window.open(this.href);" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>}
+    stats: {deleted : <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, new: <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, updated: <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>}
 }
 </pre>
 
 ### WeatherFeatureCollection
-
-```
+<pre>
 {
     {
 	"type": "FeatureCollection",
@@ -26,39 +25,39 @@
                                         ] ] ],
                             },
 		"properties": {
-			"IDENTIFIER": <String>,
-			"SENDER": <String>,
-			"SENT": <Date>,
-			"STATUS": <String>,
-			"MSGTYPE": <String>,
-			"SOURCE": <String>,
-			"SCOPE": <String>,
-			"CODE": <String>,
-			"LANGUAGE": <String>,
-			"CATEGORY": <String>,
-			"EVENT": <String>,
-			"RESPONSETYPE": <String>,
-			"URGENCY": <String>,
-			"SEVERITY": <String>,
-			"CERTAINTY": <String>,
-			"EC_PROFILE": <String>,
-			"EC_LICENSE": <String>,
-			"EC_II": <String>,
-			"EC_GROUP": <String>,
-			"EC_AREA_COLOR": <String>,
-			"EFFECTIVE": <String>,
-			"ONSET": <String>,
-			"EXPIRES": <String>,
-			"SENDERNAME": <String>,
-			"HEADLINE": <String>,
-			"DESCRIPTION": <String>,
-			"INSTRUCTION": <String>,
-			"WEB": <String>,
-			"CONTACT": <String>,
-			"PARAMETERNAME": <String>,
-			"PARAMETERVALUE": <String>,
-			"ALTITUDE": <int>,
-			"CEILING": <int>
+			"IDENTIFIER":  <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SENDER": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SENT": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"STATUS": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"MSGTYPE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SOURCE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SCOPE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"CODE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"LANGUAGE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"CATEGORY": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EVENT": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"RESPONSETYPE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"URGENCY": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SEVERITY": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"CERTAINTY": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EC_PROFILE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EC_LICENSE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EC_II": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EC_GROUP": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EC_AREA_COLOR": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EFFECTIVE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"ONSET": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"EXPIRES": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"SENDERNAME": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"HEADLINE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"DESCRIPTION": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"INSTRUCTION": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"WEB": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"CONTACT": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"PARAMETERNAME": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"PARAMETERVALUE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+			"ALTITUDE": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>,
+			"CEILING": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>
 		}
 	}]
 }
