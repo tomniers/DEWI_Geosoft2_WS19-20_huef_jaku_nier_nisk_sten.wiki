@@ -12,15 +12,15 @@ You can subscribe to real time data updates using [WebSocktes](https://en.wikipe
 let socket = io('http://localhost:3001');
 ```
 
-### 1.1 save extreme weather events
+### 1.1 updates on extreme weather events
 receive a notification when extreme weather events have changed. Access via client:
 ```
-socket.on('weatherchanges', function (wetherChanges) {
+socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
 // do something
 });
 ```
 
-### 1.2 save geolocated tweets of Germany
+### 1.2 updates on new geolocated tweets of Germany
 receive a notification when a new geoloceated tweet is stored. Access via client:
 ```
 socket.on('tweet', function (data) {
