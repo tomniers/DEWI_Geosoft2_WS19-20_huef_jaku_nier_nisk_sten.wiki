@@ -61,15 +61,14 @@ socket.on('weatherStatus', function (<a href="https://github.com/tnier01/DEWI_Ge
 </pre>
 ## 2 DWD
 ### 2.1 Get extreme weather events
-Request returns extrem weather events provided by the DWD.on local authority level in JSON format.
+Request returns extrem weather events provided by the DWD. The data are accurate at the community level.
+
+**NOTE:** Although the request is a GET request, it is implemented as a POST request. This ensures that no filter data is lost.
 ### REQUEST:
 <pre>
 POST /api/v1/weather/events/dwd
 {
-  "bbox" : {
-            "southWest": {"lat": <<a target="_blank"href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#latitude">Latitude</a>>, "lng": <double>}, 
-            "northEast": {"lat": <double>, "lng": <double>}
-           },
+  "bbox" : <bbox>,
   "events" : [<<a href=https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents>WeatherEvents<a>>]
 }
 </pre>
@@ -88,65 +87,40 @@ HTTP 1.1 200 OK
 }
 </pre>
 on failure / error:
-```
+<pre>
 HTTP 1.1 400 Bad Request
 {
- "message" : <ErrorObject>
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
 }
-```
-```
+</pre>
+<pre>
 HTTP 1.1 500 Internal Server Error
 {
- "message" : <ErrorObject>
-}
-```
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
+}</pre>
 
-### 2.2 precipitation radar observation
 
+## 3 Twitter
+### 3.1 Get Tweets
+Request returns social media ptst provided by Twitter. The accuray of the Data is transparently communicated to the user.
+
+NOTE: Although the request is a GET request, it is implemented as a POST request. This ensures that no filter data is lost.
 ### REQUEST:
-```
-POST /api/v1/weather/precipitation/radar/dwd 
+<pre>
+POST /api/v1/social/twitter/post
 {
-  "bbox" : {
-            "southWest": {"lat": <double>, "lng": <double>}, 
-            "northEast": {"lat": <double>, "lng": <double>}
-           }
+     "bbox" : <bbox>
+     "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
+     "filter" : [<String>]
 }
-```
+</pre>
+| Parameter | Description | Required |
+|-----------|-------------|----------|
+| bbox      | Filters the tweets by the given bbox. Only Tweets which are located inside the bbox will be returned | false |
+| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
+| weatherEvent | A Feature collections of extreme weather Events. Only Tweets which are laying inside thes areas will be returned | false |
 
-### RESPONSE:
-on success:
-```
-HTTP 1.1 200 OK
 
-{
-   "message": "success",
-   "result": <GeoJSON>
-}
-```
-
-on failure / error:
-```
-HTTP 1.1 500 Internal Server Error
-{
- "message" : <String>
-}
-```
-
-## 2 Twitter
-### 2.1 Get Tweets
-
-### REQUEST:
-```
-POST /api/v1/social/twitter/posts
-{
-     "bbox" : {
-            "southWest": {"lat": <double>, "lng": <double>}, 
-            "northEast": {"lat": <double>, "lng": <double>}
-           },
-    "filter" : "<keyword:String>"
-}
-```
 
 ### RESPONSE:
 _on success:_
@@ -157,39 +131,59 @@ HTTP 1.1 200 OK
 }
 
 ```
-_on failure / error:_
-```
+on failure / error:
+<pre>
 HTTP 1.1 400 Bad Request
 {
- "error" : "<errorMessage:string>"
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
 }
-```
-
-### 2.2 Set stream filter
-
-### REQUEST:
-```
-POST /api/v1/social/twitter/stream
+</pre>
+<pre>
+HTTP 1.1 500 Internal Server Error
 {
-  "bbox" : {
-            "southWest": {"lat": <double>, "lng": <double>}, 
-            "northEast": {"lat": <double>, "lng": <double>}
-           },
-  "keywords" : [<String>, <String>, ...]
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
+}</pre>
+
+### 3.2 Get Tweet
+Request returns one social media post provided by Twitter. The accuray of the Data is transparently communicated to the user.
+
+NOTE: Although the request is a GET request, it is implemented as a POST request. This ensures that no filter data is lost.
+### REQUEST:
+<pre>
+POST /api/v1/social/twitter/post/:postId
+{
+     "bbox" : <bbox>
+     "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
+     "filter" : [<String>]
 }
-```
-Optional parameters:
-* keywords
+</pre>
+| Parameter | Description | Required |
+|-----------|-------------|----------|
+| bbox      | Filters the tweets by the given bbox. Only Tweets which are located inside the bbox will be returned | false |
+| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
+| weatherEvent | A Feature collections of extreme weather Events. Only Tweets which are laying inside thes areas will be returned | false |
+|postId | The Id of the post. In relation to twitter, it is the unique TweetId | If not available, a [normal Twitter](#31-get-tweets) search is performed |
+
+
 
 ### RESPONSE:
 _on success:_
 ```
 HTTP 1.1 200 OK
+{
+   "tweets" : [tweetObject]
+}
+
 ```
-_on failure / error:_
-```
+on failure / error:
+<pre>
 HTTP 1.1 400 Bad Request
 {
- "error" : "<errorMessage:string>"
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
 }
-```
+</pre>
+<pre>
+HTTP 1.1 500 Internal Server Error
+{
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
+}</pre>
