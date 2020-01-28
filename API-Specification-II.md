@@ -127,7 +127,7 @@ _on success:_
 ```
 HTTP 1.1 200 OK
 {
-   "tweets" : [tweetObject]
+   "tweets" : [<<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweet-object">TweetObject</a>>]
 }
 
 ```
@@ -171,7 +171,7 @@ _on success:_
 ```
 HTTP 1.1 200 OK
 {
-   "tweets" : [tweetObject]
+   "tweet" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweet-object">TweetObject</a>>
 }
 
 ```
