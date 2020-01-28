@@ -15,7 +15,7 @@ let socket = io('http://localhost:3001');
 ### 1.1 updates on extreme weather events
 receive a notification when extreme weather events have changed. Access via client:
 <pre>
-socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges" target="_blank">weatherChanges</a>) {
+socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
 // do something
 });
 </pre>
