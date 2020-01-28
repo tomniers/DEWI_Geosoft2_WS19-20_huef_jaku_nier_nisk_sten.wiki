@@ -75,7 +75,7 @@ POST /api/v1/weather/events/dwd
 
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| bbox      | Filters the extreme weather events by the given bbox. If one extreme weather polygons intersects with the bbox, the polygon will be returned | false |
+| bbox      | Filters the extreme weather events by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). If one extreme weather polygons intersects with the bbox, the polygon will be returned | false |
 | events | Selection of [extrem weather events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents), which filter the extreme weather polygons. The matching polygons will be returned | false |
 ### RESPONSE:
 on success:
@@ -116,7 +116,7 @@ POST /api/v1/social/twitter/post
 </pre>
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| bbox      | Filters the tweets by the given bbox. Only Tweets which are located inside the bbox will be returned | false |
+| bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
 | weatherEvent | A Feature collections of extreme weather Events. Only Tweets which are laying inside thes areas will be returned | false |
 
@@ -159,7 +159,7 @@ POST /api/v1/social/twitter/post/:postId
 </pre>
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| bbox      | Filters the tweets by the given bbox. Only Tweets which are located inside the bbox will be returned | false |
+| bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
 | weatherEvent | A Feature collections of extreme weather Events. Only Tweets which are laying inside thes areas will be returned | false |
 |postId | The Id of the post. In relation to twitter, it is the unique TweetId | If not available, a [normal Twitter](#31-get-tweets) search is performed |
