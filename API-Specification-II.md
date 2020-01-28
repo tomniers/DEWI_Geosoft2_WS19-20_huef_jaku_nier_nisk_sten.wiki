@@ -13,16 +13,16 @@ let socket = io('http://localhost:3001');
 ```
 
 ### 1.1 updates on extreme weather events
-receive a notification when extreme weather events have changed. Access via client:
+Receive a notification when extreme weather events have changed. Access via client:
 <pre>
-socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
+socket.on('weatherChanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
 // do something
 });
 </pre>
 
 
 ### 1.2 updates on new geolocated tweets of Germany
-receive a notification when a new geoloceated tweet is stored. Access via client:
+Receive a notification when a new geoloceated tweet is stored. Access via client:
 <pre>
 socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweetupdate">tweetUpdate</a>) {
 // do something
@@ -30,14 +30,28 @@ socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_W
 </pre>
 
 ### 1.3 status updates of requests
-receive a notification when a new geoloceated tweet is stored. Access via client:
+Receive status notifications about requests send to the server. Access via client:
 <pre>
-socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweetupdate">tweetUpdate</a>) {
+socket.on('requestStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#requeststatus">requestStatus</a>) {
 // do something
 });
 </pre>
 
+### 1.4 connection of twitter stream
+Receive information about if the api is connected to the twitter stream. Access via client:
+<pre>
+socket.on('twitterStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#twitterstatus">twitterStatus</a>) {
+// do something
+});
+</pre>
 
+### 1.5 status of live-weather updates
+Receive information about when the last weather request was called and if it was successfull. Access via client:
+<pre>
+socket.on('weatherStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherstatus">weatherStatus</a>) {
+// do something
+});
+</pre>
 ## 2 DWD
 ### 2.1 extreme weather events
 
