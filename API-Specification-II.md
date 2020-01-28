@@ -83,7 +83,7 @@ on success:
 HTTP 1.1 200 OK
 
 {
-   "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes##weatherfeaturecollection">WeatherFeatureCollection</a>>
+   "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection">WeatherFeatureCollection</a>>
 }
 </pre>
 on failure / error:
@@ -110,7 +110,7 @@ NOTE: Although the request is a GET request, it is implemented as a POST request
 POST /api/v1/social/twitter/post
 {
      "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
-     "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes##weatherfeaturecollection">WeatherFeatureCollection</a>>
+     "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection">WeatherFeatureCollection</a>>
      "filter" : [<<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>]
 }
 </pre>
@@ -118,7 +118,7 @@ POST /api/v1/social/twitter/post
 |-----------|-------------|----------|
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes##weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
+| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
 
 
 
@@ -153,7 +153,7 @@ NOTE: Although the request is a GET request, it is implemented as a POST request
 POST /api/v1/social/twitter/post/:postId
 {
      "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
-     "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes##weatherfeaturecollection#weatherfeaturecollection">WeatherFeatureCollection</a>>
+     "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection#weatherfeaturecollection">WeatherFeatureCollection</a>>
      "filter" : [<<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>]
 }
 </pre>
@@ -161,7 +161,7 @@ POST /api/v1/social/twitter/post/:postId
 |-----------|-------------|----------|
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes##weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
+| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
 |postId | The Id of the post. In relation to twitter, it is the unique TweetId | If not available, a [normal Twitter](#31-get-tweets) search is performed |
 
 
