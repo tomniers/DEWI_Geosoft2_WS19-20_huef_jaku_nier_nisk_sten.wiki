@@ -164,10 +164,10 @@ Possible Events:
 ## bbox
 <pre> 
 {
-      "southWest": {"lat": <<a target="_blank"href="#longitude">Longitude</a>>, <<a target="_blank"href="#latitude">Latitude</a>>, "lng": <<a target="_blank"href="#longitude">Longitude</a>>}, 
-      "northEast": {"lat": <<a target="_blank"href="#longitude">Longitude</a>>, <<a target="_blank"href="#latitude">Latitude</a>>, "lng": <<a target="_blank"href="#longitude">Longitude</a>>}
+      "southWest": {"lat": <<a target="_blank"href="#latitude">Latitude</a>>, "lng": <<a target="_blank"href="#longitude">Longitude</a>>}, 
+      "northEast": {"lat": <<a target="_blank"href="#latitude">Latitude</a>>, "lng": <<a target="_blank"href="#longitude">Longitude</a>>}
 }
-<pre/>
+</pre>
 
 ## Coordinates
 
