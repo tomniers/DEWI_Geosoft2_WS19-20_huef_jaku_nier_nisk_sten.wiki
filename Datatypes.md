@@ -18,9 +18,9 @@
 		"geometry": {
 			"type": "MultiPolygon",
 			"coordinates" : [ [ [
-                                              [<longitude>, <latitude>],
-                                              [<longitude>, <latitude>],
-                                              [<longitude>, <latitude>],
+                                              [<<a target="_blank"href="#longitude">Longitude</a>>, <<a target="_blank"href="#latitude">Latitude</a>>],
+                                              [<<a target="_blank"href="#longitude">Longitude</a>>, <<a target="_blank"href="#latitude">Latitude</a>>],
+                                              [<<a target="_blank"href="#longitude">Longitude</a>>, <<a target="_blank"href="#latitude">Latitude</a>>],
                                               ...
                                         ] ] ],
                             },
@@ -83,8 +83,8 @@
         "geometry" : {
                 "type" : "Point",
                 "coordinates" : [
-                        11.576708933223548,
-                        48.11341144334718
+                        <<a target="_blank"href="#longitude">Longitude</a>>,
+                        <<a target="_blank"href="#latitude">Latitude</a>>
                 ]
         },
         "createdAt" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Date">Date</a>>,
@@ -96,10 +96,10 @@
         "place" : {
                 "name" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
                 "bbox" : [ //bbox of the place
-                        ,  //longitude start
-                        ,  //latitude start
-                        ,  //longitude end
-                        ,  //latitude end
+                        <<a target="_blank"href="#longitude">Longitude</a>>,  //longitude start
+                        <<a target="_blank"href="#latitude">Latitude</a>>,  //latitude start
+                        <<a target="_blank"href="#longitude">Longitude</a>>,  //longitude end
+                        <<a target="_blank"href="#latitude">Latitude</a>>,  //latitude end
                 ],
                 "accuracy" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>> //Accuracy of Place in meters
         },
@@ -144,3 +144,13 @@
      "success": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>
 }
 </pre>
+
+
+## Coordinates
+
+### Latitude
+ <[Number](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number)> between -90 and 90 (each included). Represents degrees in WGS84.
+
+### Longitude
+ <[Number](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number)> between -180 and 180 (each included). Represents degrees in WGS84.
+ 
