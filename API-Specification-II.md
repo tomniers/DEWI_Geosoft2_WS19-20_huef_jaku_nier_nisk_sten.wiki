@@ -68,7 +68,7 @@ Request returns extrem weather events provided by the DWD. The data are accurate
 <pre>
 POST /api/v1/weather/events/dwd
 {
-  "bbox" : <<a hre="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>,
+  "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>,
   "events" : [<<a href=https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents>WeatherEvents<a>>]
 }
 </pre>
@@ -109,7 +109,7 @@ NOTE: Although the request is a GET request, it is implemented as a POST request
 <pre>
 POST /api/v1/social/twitter/post
 {
-     "bbox" : <<a hre="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
+     "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
      "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
      "filter" : [<String>]
 }
@@ -152,7 +152,7 @@ NOTE: Although the request is a GET request, it is implemented as a POST request
 <pre>
 POST /api/v1/social/twitter/post/:postId
 {
-     "bbox" : <<a hre="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
+     "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
      "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
      "filter" : [<<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>]
 }
