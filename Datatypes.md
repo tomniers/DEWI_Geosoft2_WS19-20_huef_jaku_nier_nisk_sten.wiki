@@ -64,6 +64,23 @@
 
 </pre>
 
+### Weather Events
+Possibel Events:
+*  'HEAT'
+*  'UV'
+*  'POWERLINEVIBRATION'
+*  'THAW'
+*  'GLAZE'
+*  'FROST'
+*  'FOG'
+*  'SNOWDRIFT'
+*  'SNOWFALL'
+*  'HAIL'
+*  'RAIN'
+*  'TORNADO'
+*  'WIND'
+*  'THUNDERSTORM'
+
 ## Twitter Datatypes
 
 ### TweetUpdate
@@ -153,4 +170,6 @@
 
 ### Longitude
  <[Number](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number)> between -180 and 180 (each included). Represents degrees in WGS84.
+
+
  
