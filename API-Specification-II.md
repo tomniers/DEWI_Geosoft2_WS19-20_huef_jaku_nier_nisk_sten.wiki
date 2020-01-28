@@ -15,7 +15,7 @@ let socket = io('http://localhost:3001');
 ### 1.1 save extreme weather events
 receive a notification when extreme weather events have changed. Access via client:
 ```
-socket.on('weatherchanges', function (weatherData) {
+socket.on('weatherchanges', function ([weatherUpdate](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes)) {
 // do something
 });
 ```
