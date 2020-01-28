@@ -118,3 +118,29 @@
         ]
 }
 </pre>
+
+## Status Datatypes
+
+### RequestStatus
+<pre>
+{
+     "id": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+     "message": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>
+}
+</pre>
+
+### TwitterStatus
+<pre>
+{
+     "connected": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>
+}
+</pre>
+
+
+### WeatherStatus
+<pre>
+{
+     "timestamp": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Date">Date</a>>
+     "success": <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>
+}
+</pre>
