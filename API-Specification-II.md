@@ -111,7 +111,7 @@ POST /api/v1/social/twitter/post
 {
      "bbox" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox">bbox<a>>
      "weatherEvents": <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
-     "filter" : [<String>]
+     "filter" : [<<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>]
 }
 </pre>
 | Parameter | Description | Required |
