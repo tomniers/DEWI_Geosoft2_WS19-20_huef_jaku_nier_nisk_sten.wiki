@@ -86,7 +86,7 @@ Possible Events:
 
 <pre>
 {
-     "tweet": {<<a href="#tweet-object">TweetObject</a>>}     
+     "tweet": <<a href="#tweet-object">TweetObject</a>>   
 }
 </pre>
 
