@@ -3,7 +3,15 @@
 # API Specification
 
 
-## 1 Socket-Stream
+## 1 WebSockets-Stream
+
+You can subscribe to real time data updates using [WebSocktes](https://en.wikipedia.org/wiki/WebSocket). The implementation is based on [Socket-io](https://socket.io/) and using their client is recommended.
+
+```
+# create a socket.io client:
+let socket = io('http://localhost:3001');
+```
+
 ### 1.1 save extreme weather events
 receive a notification when extreme weather events have changed. Access via client:
 ```
