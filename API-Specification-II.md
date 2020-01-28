@@ -20,6 +20,10 @@ socket.on('weatherchanges', function (<a href="https://github.com/tnier01/DEWI_G
 });
 ```
 
+<pre>
+**void** Click ([**Keycode**](#keycode) key) **const**
+</pre>
+
 ### 1.2 updates on new geolocated tweets of Germany
 receive a notification when a new geoloceated tweet is stored. Access via client:
 ```
