@@ -3,7 +3,7 @@
 ### WeatherChanges
 <pre>
 {
-    weatherEvents: {<<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>}
+    weatherEvents: <<a href="#weatherfeaturecollection">WeatherFeatureCollection</a>>
     stats: {deleted : <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, new: <<a target="_blank" href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>, updated: <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>}
 }
 </pre>
