@@ -29,6 +29,14 @@ socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_W
 });
 </pre>
 
+### 1.3 status updates of requests
+receive a notification when a new geoloceated tweet is stored. Access via client:
+<pre>
+socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweetupdate">tweetUpdate</a>) {
+// do something
+});
+</pre>
+
 
 ## 2 DWD
 ### 2.1 extreme weather events
