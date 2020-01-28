@@ -11,7 +11,6 @@
 ### WeatherFeatureCollection
 <pre>
 {
-    {
 	"type": "FeatureCollection",
 	"features": [{
 		"type": "Feature",
@@ -65,7 +64,7 @@
 </pre>
 
 ### Weather Events
-Possibel Events:
+Possible Events:
 *  'HEAT'
 *  'UV'
 *  'POWERLINEVIBRATION'
