@@ -79,7 +79,7 @@
 
 <pre>
 {
-        "_id" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String">String</a>>,
+        "_id" : <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Number">Number</a>>,
         "geometry" : {
                 "type" : "Point",
                 "coordinates" : [
