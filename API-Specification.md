@@ -166,8 +166,7 @@ POST /api/v1/social/twitter/post/:postId
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only tweets which are located inside the bbox will be returned. | false |
 | filter | Selection of keywords, which the tweet must contain. The matching tweets will be returned. Note: not case sensetive. | false |
 | weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only tweets which are laying inside these areas will be returned. | false |
-|postId | The Id of the post. In relation to twitter, it is the unique TweetId. | true
-(if not delivered, a [normal Twitter](#31-get-tweets) search is performed.) |
+|postId | The Id of the post. In relation to twitter, it is the unique TweetId. | true (if not delivered, a [normal Twitter](#31-get-tweets) search is performed.) |
 
 
 
