@@ -16,6 +16,30 @@ The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/
 
 ## Error Messages
 
+### active
+| Code | Text |
+|------|------|
+| 400  | Parameter 'active' must be a Boolean.|
+
+### bbox
+
+| Code | Text |
+|------|------|
+|400 | Parameter 'bbox' needs a southWest attribute. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}`| 
+|400 | Parameter 'bbox' needs a southWest.lat attribute. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox' needs a southWest.lng attribute. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox' needs a northeast attributebbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox' needs a northeast.lat attribute. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox' needs a northeast.lng attribute. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox': southWest.lat must be a number. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox': southWest.lng must be a number. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox': northEast.lat must be a number. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox': northEast.lng must be a number. bbox Schema: `{'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}` |
+|400 | Parameter 'bbox': southWest.lat must be lower than northEast.lat |
+|400 | Parameter 'bbox': southWest.lng must be lower than northEast.lng |
+|400 | Parameter 'bbox': Latitude must be between -90 and 90 |
+|400 | Parameter 'bbox': Longitude must be between -180 and 180 |
+
 ### event
 
 | Code | Text |
@@ -25,26 +49,20 @@ The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/
 
 
 ### filter
+
 | Code | Text |
 |------|------|
 | 400  | Parameter 'filter' must be an array|
 | 400  | Parameter 'filter' must be an array of strings|
 
-### bbox
+### weatherEvents
 
 | Code | Text |
 |------|------|
-|400 | Parameter 'bbox' needs a southWest attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}}| 
-|400 | Parameter 'bbox' needs a southWest.lat attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox' needs a southWest.lng attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox' needs a northeast attributebbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox' needs a northeast.lat attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox' needs a northeast.lng attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox': southWest.lat must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox': southWest.lng must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox': northEast.lat must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox': northEast.lng must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt;}} |
-|400 | Parameter 'bbox': southWest.lat must be lower than northEast.lat |
-|400 | Parameter 'bbox': southWest.lng must be lower than northEast.lng |
-|400 | Parameter 'bbox': Latitude must be between -90 and 90 |
-|400 | Parameter 'bbox': Longitude must be between -180 and 180 |
+| 400  | Parameter 'weatherEvents' needs a type attribute. 'weatherEvents' Schema: `{'type': 'FeatureCollection', 'features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[&lt;longitude&gt;, &lt;latitude&gt;]]]]}, 'properties': {}}]}`|
+| 400  | Parameter 'weatherEvents.type' needs to be a FeatureCollection. 'weatherEvents' Schema: `{'type': 'FeatureCollection','features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[&lt;longitude&gt;, &lt;latitude&gt;]]]]}, 'properties': {}}]}`|
+| 400  | Parameter 'weatherEvents' needs a features attribute. 'weatherEvents' Schema: `{'type': 'FeatureCollection','features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[&lt;longitude&gt;, &lt;latitude&gt;]]]]}, 'properties': {}}]}`|
+| 400  | Parameter 'weatherEvents.features' must be an array. 'weatherEvents' Schema: |
+| 400  | Parameter 'weatherEvents.features[0]' needs a type attribute. 'weatherEvents' Schema: `{'type': 'FeatureCollection','features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[ &lt;longitude&gt;, &lt;latitude&gt; ]]]]}, 'properties': {}}]}`|
+| 400  | Parameter 'weatherEvents.features[0].type' needs to be a Feature. 'weatherEvents' Schema: `{'type': 'FeatureCollection','features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[&lt;longitude&gt;, &lt;latitude&gt;]]]]}, 'properties': {}}]}`|
+| 400  | Parameter 'weatherEvents..features[0].properties' must be a valid Json.. 'weatherEvents' Schema: `{'type': 'FeatureCollection','features': [{'type': 'Feature', 'geometry': {'type': 'MultiPolygon', 'coordinates': [[[[&lt;longitude&gt;, &lt;latitude&gt;]]]]}, 'properties': {}}]}`|
