@@ -78,7 +78,7 @@ POST /api/v1/weather/events/dwd
 | bbox      | Filters the extreme weather events by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). If one extreme weather polygon. intersects with the bbox, the polygon will be returned. | false |
 | events | Selection of [extrem weather events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents), which filter the extreme weather polygons. The matching polygons will be returned. | false |
 ### RESPONSE:
-on success:
+_on success:_
 <pre>
 HTTP 1.1 200 OK
 
@@ -86,7 +86,7 @@ HTTP 1.1 200 OK
    "weatherEvents": <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection">WeatherFeatureCollection</a>>
 }
 </pre>
-on failure / error:
+_on failure / error:_
 <pre>
 HTTP 1.1 400 Bad Request
 {
@@ -159,9 +159,9 @@ POST /api/v1/social/twitter/post/:postId
 | Parameter | Description | Required |
 |-----------|-------------|----------|
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
-| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
-|postId | The Id of the post. In relation to twitter, it is the unique TweetId | If not available, a [normal Twitter](#31-get-tweets) search is performed |
+| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: not case sensetive. | false |
+| weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned. | false |
+|postId | The Id of the post. In relation to twitter, it is the unique TweetId. | If not available, a [normal Twitter](#31-get-tweets) search is performed. |
 
 
 
@@ -174,7 +174,7 @@ HTTP 1.1 200 OK
 }
 </pre>
 
-on failure / error:
+_on failure / error:_
 <pre>
 HTTP 1.1 400 Bad Request
 {
@@ -189,7 +189,7 @@ HTTP 1.1 500 Internal Server Error
 
 ## 4 Demo
 ### 4.1 PUT Demo
-Possibilylit to start or stop the Demo.
+Possibility to start or stop the Demo.
 ### REQUEST:
 <pre>
 PUT /api/v1/demo
@@ -200,7 +200,7 @@ PUT /api/v1/demo
 
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| active    | Boolean to set the demo active or not active | true |
+| active    | Boolean to set the demo active or not active. | true |
 
 
 
@@ -220,7 +220,7 @@ HTTP 1.1 200 OK
 }
 </pre>
 
-on failure / error:
+_on failure / error:_
 <pre>
 HTTP 1.1 400 Bad Request
 {
