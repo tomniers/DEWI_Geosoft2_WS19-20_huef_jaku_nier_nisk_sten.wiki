@@ -23,7 +23,7 @@ let socket = io('http://localhost:3001');
 Receive a notification when extreme weather events have changed. Access via client:
 <pre>
 socket.on('weatherChanges', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherchanges">weatherChanges</a>) {
-// do something
+   // do something
 });
 </pre>
 
@@ -32,7 +32,7 @@ socket.on('weatherChanges', function (<a href="https://github.com/tnier01/DEWI_G
 Receive a notification when a new geoloceated tweet is stored. Access via client:
 <pre>
 socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#tweetupdate">tweetUpdate</a>) {
-// do something
+   // do something
 });
 </pre>
 
