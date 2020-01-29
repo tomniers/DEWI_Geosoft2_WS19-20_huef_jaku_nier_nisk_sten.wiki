@@ -1,6 +1,6 @@
 # Response codes
 
-The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) in addition to JSON-based error codes and messages. The messages are provided as [String](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String)
+The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) in addition to JSON-based error codes and messages. The messages are provided as [String](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/String).
 
 <pre>
 {
