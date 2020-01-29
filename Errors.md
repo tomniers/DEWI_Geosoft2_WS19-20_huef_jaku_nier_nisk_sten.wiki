@@ -55,6 +55,11 @@ The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/
 | 400  | Parameter 'filter' must be an array|
 | 400  | Parameter 'filter' must be an array of strings|
 
+### postId
+| Code | Text |
+|------|------|
+| 400  | Parameter 'postId' must be a Twitter-ID. This identifier only contains digits.
+
 ### weatherEvents
 
 | Code | Text |
