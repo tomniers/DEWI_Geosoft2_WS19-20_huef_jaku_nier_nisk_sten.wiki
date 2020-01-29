@@ -16,7 +16,35 @@ The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/
 
 ## Error Messages
 
+### event
+
+| Code | Text |
+|------|------|
+| 400  | Parameter 'events' must be an array|
+| 400  | Parameter 'events' must be an array of strings|
+
+
+### filter
+| Code | Text |
+|------|------|
+| 400  | Parameter 'filter' must be an array|
+| 400  | Parameter 'filter' must be an array of strings|
+
 ### bbox
 
-
-
+| Code | Text |
+|------|------|
+|400 | Parameter 'bbox' needs a southWest attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}}| 
+|400 | Parameter 'bbox' needs a southWest.lat attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox' needs a southWest.lng attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox' needs a northeast attributebbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox' needs a northeast.lat attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox' needs a northeast.lng attribute. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox': southWest.lat must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox': southWest.lng must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox': northEast.lat must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox': northEast.lng must be a number. bbox Schema: {'bbox' : {'southWest': {'lat': &lt;double&gt, 'lng': &lt;double&gt}, 'northEast': {'lat': &lt;double&gt;, 'lng': &lt;double&gt}} |
+|400 | Parameter 'bbox': southWest.lat must be lower than northEast.lat |
+|400 | Parameter 'bbox': southWest.lng must be lower than northEast.lng |
+|400 | Parameter 'bbox': Latitude must be between -90 and 90 |
+|400 | Parameter 'bbox': Longitude must be between -180 and 180 |
