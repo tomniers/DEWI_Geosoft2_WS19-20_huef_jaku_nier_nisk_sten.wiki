@@ -187,3 +187,49 @@ HTTP 1.1 500 Internal Server Error
 {
  "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
 }</pre>
+
+## 4 Demo
+### 4.1 Post Demo
+
+### REQUEST:
+<pre>
+POST /api/v1/demo
+{
+     active: <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>
+}
+</pre>
+
+| Parameter | Description | Required |
+|-----------|-------------|----------|
+| active    | Boolean to set the demo active or not active | true |
+
+
+
+### RESPONSE:
+_on success:_
+<pre>
+HTTP 1.1 200 OK
+{
+   message: 'Demo is not activated.'
+}
+</pre>
+
+<pre>
+HTTP 1.1 200 OK
+{
+   message: 'Demo is activated.'
+}
+</pre>
+
+on failure / error:
+<pre>
+HTTP 1.1 400 Bad Request
+{
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
+}
+</pre>
+<pre>
+HTTP 1.1 500 Internal Server Error
+{
+ "message" : <<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/errors">ErrorObject</a>>
+}</pre>
