@@ -189,11 +189,11 @@ HTTP 1.1 500 Internal Server Error
 }</pre>
 
 ## 4 Demo
-### 4.1 Post Demo
-
+### 4.1 PUT Demo
+Possibilylit to start or stop the Demo.
 ### REQUEST:
 <pre>
-POST /api/v1/demo
+PUT /api/v1/demo
 {
      active: <<a target="_blank"href="https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Boolean">Boolean</a>>
 }
