@@ -40,15 +40,15 @@ socket.on('tweet', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_W
 Receive status notifications about requests send to the server. Access via client:
 <pre>
 socket.on('requestStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#requeststatus">requestStatus</a>) {
-// do something
+   // do something
 });
 </pre>
 
 ### 1.4 connection of twitter stream
-Receive information about if the api is connected to the twitter stream. Access via client:
+Receive information about whether the api is connected to the twitter stream. Access via client:
 <pre>
 socket.on('twitterStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#twitterstatus">twitterStatus</a>) {
-// do something
+   // do something
 });
 </pre>
 
@@ -56,12 +56,12 @@ socket.on('twitterStatus', function (<a href="https://github.com/tnier01/DEWI_Ge
 Receive information about when the last weather request was called and if it was successfull. Access via client:
 <pre>
 socket.on('weatherStatus', function (<a href="https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherstatus">weatherStatus</a>) {
-// do something
+   // do something
 });
 </pre>
 ## 2 DWD
 ### 2.1 Get extreme weather events
-Request returns extrem weather events provided by the DWD. The data are accurate at the community level.
+Request returns extrem weather events provided by the DWD. The data accuracy is at municipal level.
 
 **NOTE:** Although the request is a GET request, it is implemented as a POST request. This ensures that no filter data is lost.
 ### REQUEST:
@@ -75,8 +75,8 @@ POST /api/v1/weather/events/dwd
 
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| bbox      | Filters the extreme weather events by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). If one extreme weather polygons intersects with the bbox, the polygon will be returned | false |
-| events | Selection of [extrem weather events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents), which filter the extreme weather polygons. The matching polygons will be returned | false |
+| bbox      | Filters the extreme weather events by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). If one extreme weather polygon. intersects with the bbox, the polygon will be returned. | false |
+| events | Selection of [extrem weather events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherevents), which filter the extreme weather polygons. The matching polygons will be returned. | false |
 ### RESPONSE:
 on success:
 <pre>
@@ -102,7 +102,7 @@ HTTP 1.1 500 Internal Server Error
 
 ## 3 Twitter
 ### 3.1 Get Tweets
-Request returns social media ptst provided by Twitter. The accuray of the Data is transparently communicated to the user.
+Request returns social media posts provided by Twitter. The accuray of the Data is transparently communicated to the user.
 
 NOTE: Although the request is a GET request, it is implemented as a POST request. This ensures that no filter data is lost.
 ### REQUEST:
@@ -116,9 +116,9 @@ POST /api/v1/social/twitter/post
 </pre>
 | Parameter | Description | Required |
 |-----------|-------------|----------|
-| bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
-| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
+| bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned. | false |
+| filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: not case sensetive. | false |
+| weatherEvents | A [feature collection of extreme weather events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned. | false |
 
 
 ### RESPONSE:
@@ -130,7 +130,7 @@ HTTP 1.1 200 OK
 }
 </pre>
 
-on failure / error:
+_on failure / error:_
 <pre>
 HTTP 1.1 400 Bad Request
 {
