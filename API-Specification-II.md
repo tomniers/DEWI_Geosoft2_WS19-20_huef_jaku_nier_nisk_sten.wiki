@@ -118,8 +118,7 @@ POST /api/v1/social/twitter/post
 |-----------|-------------|----------|
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
-
+| weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
 
 
 ### RESPONSE:
@@ -161,7 +160,7 @@ POST /api/v1/social/twitter/post/:postId
 |-----------|-------------|----------|
 | bbox      | Filters the tweets by the given [bbox](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#bbox). Only Tweets which are located inside the bbox will be returned | false |
 | filter | Selection of keywords, which the Tweet must contain. The matching tweets will be returned. Note: Not Case Sensetive | false |
-| weatherEvent | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
+| weatherEvents | A [Feature collections of extreme weather Events](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes#weatherfeaturecollection). Only Tweets which are laying inside thes areas will be returned | false |
 |postId | The Id of the post. In relation to twitter, it is the unique TweetId | If not available, a [normal Twitter](#31-get-tweets) search is performed |
 
 
