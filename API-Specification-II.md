@@ -1,7 +1,7 @@
 <img src="https://trello-attachments.s3.amazonaws.com/5db04f4543b6db4e205eca74/5db050cc3cc62269e46209f6/9a797436aaf2da147aaa14089727342e/DEWI_Logo.jpg" alt="DEWI direct extrem weather information" width="350"/> 
 
 # API Specification
-All requests assume the payload encoded as JSON with ```Content-type: application/json``` header. Parameters prepended with a colon ( are parameters which should be specified through the URL. Incorrect or missing parameters result in a response with the status code 400 and a message for further information to help the user to achieve a successfull response.
+All requests assume the payload encoded as JSON with ```Content-type: application/json``` header. Parameters prepended with a colon are parameters which should be specified through the URL. Incorrect or missing parameters result in a response with the status code 400 and a message for further information to help the user to achieve a successfull response.
  
 An ```X-Request-Id``` header can be set for all requests. The [output](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/wiki/Datatypes/#requeststatus) of [status updates](#13-status-updates-of-requests) contain the id that was set as the ```X-Request-Id``` in the request. However, it is not necessary to set an ID. Example:
 <pre>
