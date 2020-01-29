@@ -12,6 +12,7 @@ The standard DEWI API returns [HTTP status codes](https://en.wikipedia.org/wiki/
 | Code | Text | Description |
 |------|------|-------------|
 |400| Bad Request | The request was invalid or cannot be otherwise served. An accompanying error message will explain further. |
+|404| Not Found | The requested resource could not be found.|
 |500| Internal Server Error | Something is broken. This is usually a temporary error, for example in a high load situation or if an endpoint is temporarily having issues. Please create an [Issue on Github](https://github.com/tnier01/DEWI_Geosoft2_WS19-20_huef_jaku_nier_nisk_sten/issues/new) with description of the Error or try again later.|
 
 ## Error Messages
